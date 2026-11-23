@@ -68,7 +68,4 @@ node_modules/
 .dataconnect
 
 .vercel
-.env
-.env.*
-.env.local
-.env.production
+config.bat
